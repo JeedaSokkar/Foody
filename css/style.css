@@ -1,0 +1,232 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&display=swap');
+body{
+  
+    --main-color:#F65005;
+    --sub-color:#3CB815;
+    overflow-x: hidden;
+}
+/*Navbar*/
+.title{
+   color: var(--sub-color) !important
+}
+.subTitle{
+    color:var(--main-color) !important
+}
+
+.navbar ul li a:hover{
+color: var(--main-color) ;
+}
+/*Navbar*/
+/*section one*/
+.titleFood{
+   font-size: 50px !important;
+      font-family: "DM Serif Display", serif;
+     width: 350px;
+
+}
+.titleOrg{
+   font-size: 45px !important;
+      font-family: "DM Serif Display", serif;
+     width: 350px;
+
+}
+
+.btnProducts{
+background-color: var(--sub-color);
+border: var(--sub-color);
+width: 140px;
+height: 50px;
+
+}
+.btnServices{
+background-color: var(--main-color);
+border: var(--main-color);
+width: 140px;
+height: 50px;
+}
+.btnPrev,.btnNext{
+background-color: var(--sub-color);
+opacity: calc(.3);
+width: 50px;
+height: 50px;
+top: 250px;
+}
+
+/*section one*/
+/*section about*/
+
+.ImgAbout{
+  width: 100%;
+    height: auto;
+   border-radius: 15px;
+}
+.TitleAbout{
+    font-size: 60px !important;
+      font-family: "DM Serif Display", serif;
+}
+.Secabout i{
+   color: var(--sub-color);
+   margin-right: 10px;
+}
+.Secabout .btnRead{
+   background-color: var(--sub-color);
+   border: var(--sub-color);
+   width: 190px;
+   padding: 15px;
+}
+/*section about*/
+
+/*section Our Features*/
+.OurFeatures{
+   background-color:#f7f7f7f7;
+}
+.TitleFeat{
+   font-size: 60px !important;
+      font-family: "DM Serif Display", serif; 
+}
+.OurFeatures .card img{
+width: 110px;
+height: auto;
+}
+.OurFeatures .btn{
+   width: 140px;
+height: 50px;
+}
+.OurFeatures .card:hover{
+transform: scale(1.1);
+}
+/*section Our Features*/
+
+/*Our Products*/
+.TitleProducts{
+   font-size: 60px !important;
+      font-family: "DM Serif Display", serif; 
+}
+.OurProducts .card-title:hover{
+   color:var(--sub-color);
+}
+.OurProducts img:hover{
+   transform:scale(.9);
+}
+.OurProducts .priceSale{
+   color: var(--sub-color);
+}
+.OurProducts .icon {
+   color: var(--sub-color);
+}
+.OurProducts .card{
+   height: 100%;
+}
+.OurProducts .titlebtn{
+   color: #000;
+}
+.OurProducts .titlebtn:hover{
+   color: var(--sub-color);
+   cursor: pointer;
+}
+.btnBrowse{
+   background-color: var(--sub-color);
+   border: var(--sub-color);
+   width: 300px;
+   height: 70px;
+}
+
+/*Our Products*/
+/*OurFirm*/
+.OurFirm{
+   background-color: var(--sub-color);
+   height: auto;
+}
+.TitleFirm{
+font-size: 60px !important;
+      font-family: "DM Serif Display", serif;    
+}
+.OurFirm .btnFirm{
+    background-color: var(--main-color);
+   border: var(--main-color);
+   width: 200px;
+   height: 50px;
+}
+/*OurFirm*/
+
+/*Customer Review*/
+.CustomerReview{
+   background-color:#f7f7f7f7;
+ 
+}
+.TitleCustomer {
+   font-size: 60px !important;
+      font-family: "DM Serif Display", serif;
+}
+.CustomerReview img{
+   width:70px;
+}
+
+   /*Customer Review*/
+
+/*Latest Blog*/
+.TitleBlog{
+     font-size: 60px !important;
+      font-family: "DM Serif Display", serif;
+}
+.LatestBlog .card{
+      background-color:#f7f7f7f7;
+
+}
+.LatestBlog h5{
+ font-family: "DM Serif Display", serif;
+
+}
+.LatestBlog h5:hover{
+   color: var(--sub-color);
+}
+.LatestBlog i{
+   color: var(--sub-color);
+}
+/*Latest Blog*/
+/*Footer*/
+
+.QuickLinks a:hover{
+color: white;
+transform: scale(1.1);
+}
+.form ::placeholder{
+   color: white;
+   opacity: 2;
+}
+.form input{
+   color: white !important;
+}
+
+
+.form button{
+background-color: var(--sub-color);
+}
+/*Footer*/
+
+/*about page*/
+.titleAbout{
+   font-size: 75px !important;
+        font-family: "DM Serif Display", serif;
+}
+/*about page*/
+/*Contact Us*/
+.contactdiv{
+background-color: var(--sub-color);
+}
+.contactdiv h5{
+           font-family: "DM Serif Display", serif;
+
+}
+.contactdiv .icon a{
+   width:40px;
+   height: 40px;
+}
+.contactdiv2 span{
+   color: var(--sub-color);
+}
+.btnSend{
+   background-color: var(--sub-color);
+}
+/*Contact Us*/
+
